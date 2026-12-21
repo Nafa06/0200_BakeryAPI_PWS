@@ -10,6 +10,10 @@ app.use(express.urlencoded({ extended: true }));
 // Swagger UI dan OpenAPI JSON dapat diakses tanpa login dan tanpa koneksi database.
 app.use(require("./docs/swagger"));
 
+app.get("/", (req, res) => {
+  res.redirect("/api-docs");
+});
+
 let databaseReady = false;
 let databasePromise = null;
 
