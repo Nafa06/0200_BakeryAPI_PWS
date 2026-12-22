@@ -23,7 +23,7 @@ REST API manajemen pesanan Bakery berbasis Express.js, Sequelize ORM, dan Postgr
 
 ## Pengujian melalui Swagger UI
 
-Buka `[https://0200-bakery-api-pws.vercel.app/api-docs](https://0200-bakery-api-pws.vercel.app/api-docs)` (online) atau `http://localhost:3000/api-docs` (lokal), lalu ikuti langkah berikut:
+Buka [https://0200-bakery-api-pws.vercel.app/api-docs](https://0200-bakery-api-pws.vercel.app/api-docs) (online) atau `http://localhost:3000/api-docs` (lokal), lalu ikuti langkah berikut:
 
 1. Untuk menguji hak akses penuh (`ADMIN`), buka `POST /login`, klik **Try it out**, masukkan `admin@bakery.com` / `Admin123!` (hasil `npm run seed`), lalu salin nilai `token` dan `refreshToken`.
    *(Untuk uji RBAC `USER`, gunakan `POST /register` atau login `user@bakery.com` / `User123!` — endpoint tulis master data akan mengembalikan `403`.)*
