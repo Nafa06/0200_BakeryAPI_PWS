@@ -12,6 +12,7 @@ const development = {
 const production = {
   use_env_variable: "POSTGRES_URL",
   dialect: "postgres",
+  dialectModule: require("pg"),
   dialectOptions: {
     ssl: {
       require: true,
